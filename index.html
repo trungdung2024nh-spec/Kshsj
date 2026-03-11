@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio Huỳnh Kim Oanh</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial;
+background:#eef2f7;
+}
+
+/* MENU */
+
+header{
+background:#0a1f44;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#ffd700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+/* AIRPLANE */
+
+.airplane{
+position:absolute;
+font-size:40px;
+top:20%;
+left:-100px;
+animation:fly 12s linear infinite;
+}
+
+@keyframes fly{
+
+0%{left:-100px;}
+
+100%{left:110%;}
+
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.btn{
+background:#ffd700;
+padding:12px 25px;
+border:none;
+border-radius:6px;
+margin:10px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* SECTION */
+
+section{
+padding:100px 60px;
+}
+
+.title{
+font-size:32px;
+border-bottom:4px solid #ffd700;
+display:inline-block;
+margin-bottom:30px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 6px 12px rgba(0,0,0,0.1);
+line-height:1.7;
+}
+
+.img{
+width:100%;
+border-radius:10px;
+margin:20px 0;
+}
+
+/* SKILLS */
+
+.skill{
+margin:20px 0;
+}
+
+.bar{
+background:#ddd;
+height:12px;
+border-radius:10px;
+overflow:hidden;
+}
+
+.fill{
+background:#ffd700;
+height:12px;
+width:0;
+animation:load 2s forwards;
+}
+
+@keyframes load{
+
+from{width:0;}
+
+}
+
+/* PROJECT */
+
+.project{
+background:white;
+padding:25px;
+border-radius:10px;
+margin-bottom:25px;
+box-shadow:0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+
+.contact{
+background:white;
+padding:30px;
+border-radius:10px;
+max-width:500px;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a1f44;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Huỳnh Kim Oanh</div>
+
+<nav>
+
+<a href="#about">Giới thiệu</a>
+<a href="#skills">Kỹ năng</a>
+<a href="#resume">Học vấn</a>
+<a href="#works">Dự án</a>
+<a href="#contact">Liên hệ</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="airplane">✈️</div>
+
+<h1>PORTFOLIO CÁ NHÂN</h1>
+
+<p>Huỳnh Kim Oanh – Lớp 11B4</p>
+
+<p>Định hướng: Tiếp viên hàng không</p>
+
+<button class="btn" onclick="scrollToSection('about')">
+Giới thiệu bản thân
+</button>
+
+<button class="btn" onclick="scrollToSection('contact')">
+Liên hệ
+</button>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">Giới thiệu bản thân</h2>
+
+<div class="card">
+
+<img class="img"
+src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+
+<p>
+
+Xin chào! Tôi là <b>Huỳnh Kim Oanh</b>, học sinh lớp 11B4
+tại trường THPT Tôn Đức Thắng – Nam Ninh Hòa.
+
+</p>
+
+<p>
+
+Tôi yêu thích việc khám phá thế giới và giao tiếp với
+nhiều người đến từ các quốc gia khác nhau.
+
+</p>
+
+<p>
+
+Ước mơ của tôi là trở thành một tiếp viên hàng không,
+được làm việc trong môi trường chuyên nghiệp
+và mang đến những chuyến bay an toàn cho hành khách.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Kỹ năng cốt lõi</h2>
+
+<div class="card">
+
+<img class="img"
+src="https://images.unsplash.com/photo-1551836022-d5d88e9218df">
+
+<div class="skill">
+
+Tiếng Anh giao tiếp – 88%
+
+<div class="bar">
+
+<div class="fill" style="width:88%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+Kiến thức Địa lý & Văn hóa – 83%
+
+<div class="bar">
+
+<div class="fill" style="width:83%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+Xử lý tình huống – 80%
+
+<div class="bar">
+
+<div class="fill" style="width:80%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+Khả năng thích nghi – 86%
+
+<div class="bar">
+
+<div class="fill" style="width:86%"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="resume">
+
+<h2 class="title">Học vấn</h2>
+
+<div class="card">
+
+<img class="img"
+src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+
+<p><b>2024 – Hiện tại:</b> Học sinh lớp 11B4</p>
+
+<p>Trường THPT Tôn Đức Thắng – Nam Ninh Hòa</p>
+
+<p><b>Tổ hợp môn:</b> Toán – Địa lý – Tiếng Anh</p>
+
+<p>
+
+Tổ hợp môn giúp tôi phát triển kỹ năng giao tiếp quốc tế,
+hiểu biết về các quốc gia và khả năng tư duy logic.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="works">
+
+<h2 class="title">Các dự án</h2>
+
+<div class="project">
+
+<img class="img"
+src="https://images.unsplash.com/photo-1526779259212-756e0cfd5d40">
+
+<h3>Khám phá các châu lục</h3>
+
+<p>
+
+Tìm hiểu về các sân bay quốc tế và khí hậu
+tại các điểm đến du lịch nổi tiếng trên thế giới.
+
+</p>
+
+</div>
+
+<div class="project">
+
+<img class="img"
+src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+<h3>Giao tiếp văn minh trong dịch vụ</h3>
+
+<p>
+
+Thiết kế các đoạn hội thoại tiếng Anh
+trong các tình huống phục vụ hành khách.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Liên hệ</h2>
+
+<div class="contact">
+
+<p><b>Huỳnh Kim Oanh</b></p>
+
+<p>Email: Huynhkimoanh762009@gmail.com</p>
+
+<p>Địa chỉ: Thôn Vạn Thuận, Nam Ninh Hòa, Khánh Hòa</p>
+
+<p>Trường: THPT Tôn Đức Thắng</p>
+
+<p>
+
+Phương châm:  
+<b>"Không ngừng học hỏi hôm nay để chạm tới bầu trời ngày mai."</b>
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© Portfolio Huỳnh Kim Oanh
+
+</footer>
+
+<script>
+
+function scrollToSection(id){
+
+document.getElementById(id).scrollIntoView({behavior:"smooth"});
+
+}
+
+</script>
+
+</body>
+
+</html>
